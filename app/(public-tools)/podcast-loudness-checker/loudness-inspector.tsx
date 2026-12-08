@@ -243,14 +243,6 @@ export default function LoudnessInspector() {
             >
               Run a file through PodMaster
             </a>
-            <a
-              href="https://saltwaves.studio/founding"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-1.5 block text-xs text-[#f1ede8]/35 underline-offset-2 hover:underline"
-            >
-              20 Founding spots. $129 for the first year, then $190/year.
-            </a>
           </div>
 
           <div

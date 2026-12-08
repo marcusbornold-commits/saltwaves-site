@@ -10,7 +10,6 @@ const navItems = [
   { href: "/services", label: "Post-production" },
   { href: "/pricing", label: "Pricing" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/founding", label: "Founding", highlight: true },
 ];
 
 export function Nav({ dark, isLoggedIn = false }: { dark?: boolean; isLoggedIn?: boolean }) {
@@ -26,9 +25,7 @@ export function Nav({ dark, isLoggedIn = false }: { dark?: boolean; isLoggedIn?:
           <ul className="nav-links">
             {navItems.map((item) => (
               <li key={item.href}>
-                <a href={item.href} className={item.highlight ? "nav-founding" : undefined}>
-                  {item.label}
-                </a>
+                <a href={item.href}>{item.label}</a>
               </li>
             ))}
           </ul>
@@ -69,11 +66,7 @@ export function Nav({ dark, isLoggedIn = false }: { dark?: boolean; isLoggedIn?:
         <ul>
           {navItems.map((item) => (
             <li key={item.href}>
-              <a
-                href={item.href}
-                className={item.highlight ? "nav-founding" : undefined}
-                onClick={() => setMenuOpen(false)}
-              >
+              <a href={item.href} onClick={() => setMenuOpen(false)}>
                 {item.label}
               </a>
             </li>
@@ -389,9 +382,6 @@ export function Pricing({
             <span className="save-pill">save 2 months</span>
           </div>
         </div>
-        <a href="/founding" className="founding-pricing-banner reveal">
-          Founding — $129 for your first year of Creator, then $190/year. Limited to 20 seats
-        </a>
         <div className="pricing-grid">
           {tiers.map((t, i) => (
             <article className={"price-card reveal reveal-d" + (i + 1) + (t.featured ? " featured" : "")} key={t.name}>
@@ -467,7 +457,7 @@ function SocialIcon({ kind }: any) {
   );
 }
 
-export function Footer({ omitFounding = false, b2b = false }: { omitFounding?: boolean; b2b?: boolean } = {}) {
+export function Footer({ b2b = false }: { b2b?: boolean } = {}) {
   return (
     <footer className="footer" data-screen-label="Footer">
       <div className="container">
@@ -513,9 +503,6 @@ export function Footer({ omitFounding = false, b2b = false }: { omitFounding?: b
               <h4>Company</h4>
               <ul>
                 <li><a href="/#about">About</a></li>
-                {!omitFounding && (
-                  <li><a href="/founding">Founding</a></li>
-                )}
                 {!b2b && (
                   <li><a href="/services">Post-production</a></li>
                 )}

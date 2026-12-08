@@ -12,7 +12,7 @@ export default function TermsOfServicePage() {
   return (
     <article className={styles.page}>
       <h1>Terms of Service</h1>
-      <p className={styles.updated}>Last updated: 15 September 2026</p>
+      <p className={styles.updated}>Last updated: 8 December 2026</p>
 
       <h2>The service</h2>
       <p>Automated post-processing of recorded speech.</p>
@@ -28,10 +28,11 @@ export default function TermsOfServicePage() {
 
       <h2>Founding membership</h2>
       <p>
-        New Founding memberships cost $129 for the first year, then renew at the regular Creator price of $190 per year unless cancelled. The discount applies only to the first year. Includes access to the Creator tier,
-        with 10 hours of processing per month. It does not cover standalone
-        future products, and does not cover the RSS portal, which is a
-        separate paid feature.
+        The Founding offer is closed to new purchases. Existing Founding
+        memberships keep Creator-tier access under the terms in force at
+        purchase, including the first-year discount where applicable. Founding
+        does not cover standalone future products, and does not cover the RSS
+        portal, which is a separate paid feature.
       </p>
 
       <h2>Your responsibility</h2>

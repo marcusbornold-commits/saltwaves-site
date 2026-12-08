@@ -81,7 +81,7 @@ export async function createFoundingCheckout(ownerId: string, customerId: string
     billing_address_collection: "required",
     expires_at: slot.checkout_expires_at,
     success_url: "https://saltwaves.studio/account?checkout=success&founding=1",
-    cancel_url: "https://saltwaves.studio/founding?checkout=cancel",
+    cancel_url: "https://saltwaves.studio/pricing?checkout=cancel",
   }, { idempotencyKey: `founding-year1-${slot.reservation_id}` });
   const { error: updateError } = await db.from("founding_slots").update({ session_id: session.id })
     .eq("slot", slot.slot).eq("reservation_id", slot.reservation_id).eq("state", "held");

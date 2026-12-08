@@ -49,11 +49,11 @@ export default function PrivacyPolicyPage() {
 
       <h2>Where processing happens</h2>
       <p>
-        Audio processing runs on our own hardware within the EU. Creator,
-        Studio and Founding uploads use private Supabase Storage in Frankfurt
-        as temporary input storage before our hardware retrieves the file for
-        processing. Completed, cancelled and expired cloud inputs are removed
-        by automatic cleanup. Mastered files are served from our own hardware.
+        Audio processing runs on our own hardware within the EU. Creator and
+        Studio uploads use private Supabase Storage in Frankfurt as temporary
+        input storage before our hardware retrieves the file for processing.
+        Completed, cancelled and expired cloud inputs are removed by automatic
+        cleanup. Mastered files are served from our own hardware.
       </p>
 
       <h2>Paid accounts</h2>
