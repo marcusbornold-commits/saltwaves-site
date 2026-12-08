@@ -8,7 +8,7 @@ export default function PostProductionLayout({
   return (
     <>
       {children}
-      <Footer omitFounding b2b />
+      <Footer b2b />
     </>
   );
 }

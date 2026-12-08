@@ -39,9 +39,8 @@ export function getCheckoutSuccessUrl(founding: boolean): string {
 }
 
 export function getCheckoutCancelUrl(founding: boolean): string {
-  if (founding) {
-    return `${appBaseUrl()}/founding?checkout=cancel`;
-  }
+  // Founding offer UI is retired; cancel always returns to pricing.
+  void founding;
   return `${appBaseUrl()}/pricing?checkout=cancel`;
 }
 
